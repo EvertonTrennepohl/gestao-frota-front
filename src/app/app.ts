@@ -10,5 +10,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('controle-pneus-front');
+  protected readonly title = signal('gestao-frota-front');
 }

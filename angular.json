@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "controle-pneus-front": {
+    "gestao-frota-front": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "controle-pneus-front:build:production"
+              "buildTarget": "gestao-frota-front:build:production"
             },
             "development": {
-              "buildTarget": "controle-pneus-front:build:development"
+              "buildTarget": "gestao-frota-front:build:development"
             }
           },
           "defaultConfiguration": "development"

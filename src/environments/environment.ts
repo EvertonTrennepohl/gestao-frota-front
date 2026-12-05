@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://controle-pneus-frota.onrender.com/api/v1',
+  apiUrl: 'https://gestao-frota-api-yj6z.onrender.com/api/v1',
 };
